@@ -2,9 +2,12 @@
 
 **A purpose-built database for AI memory engineering—in development.**
 
+> [!NOTE]
+> **Under construction.** The AtoposDB implementation is currently developed in a private repository. This public repository contains documentation and discussion.
+
 AtoposDB is being developed as a native temporal graph database for people and AI agents to continue work across sessions, channels, and providers. Its purpose is to preserve connected knowledge, decisions, and evidence so earlier work can be inspected, corrected, compared, and reused.
 
-This is the public documentation and discussion repository. No public engine package, runnable database release, or hosted workspace is provided here.
+No public engine package, runnable database release, or hosted workspace is provided here.
 
 [Website](https://lateralthinkingmachines.ai/) · [Technical overview](https://lateralthinkingmachines.ai/overview/) · [Development directions](ROADMAP.md) · [Questions](https://github.com/LateralThinkingMachine/atoposdb/issues)
 
