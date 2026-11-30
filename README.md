@@ -1,6 +1,8 @@
 # AtoposDB
 
-**A purpose-built database for AI memory engineering—in development.**
+**When evidence changes, see which decisions need review.**
+
+AtoposDB · Native temporal graph database and workspace · In development
 
 > [!NOTE]
 > **Under construction.** The AtoposDB implementation is currently developed in a private repository. This public repository contains documentation and discussion.
@@ -9,11 +11,27 @@ AtoposDB is being developed as a native temporal graph database for people and A
 
 No public engine package, runnable database release, or hosted workspace is provided here.
 
-[Website](https://lateralthinkingmachines.ai/) · [Technical overview](https://lateralthinkingmachines.ai/overview/) · [Development directions](ROADMAP.md) · [Questions](https://github.com/LateralThinkingMachine/atoposdb/issues)
+[Design walkthrough](https://lateralthinkingmachines.ai/#correction-example) · [Technical overview](https://lateralthinkingmachines.ai/overview/) · [AI Memory research](https://lateralthinkingmachines.ai/research/ai-memory/) · [Development directions](ROADMAP.md) · [Questions](https://github.com/LateralThinkingMachine/atoposdb/issues)
+
+## Start with a correction
+
+Imagine a planning agent recommends a Friday launch using a Thursday delivery estimate. The estimate is later corrected to Monday. The intended AtoposDB workflow preserves the original message and reply, records the correction, identifies the linked recommendation for review, and supplies the relevant permitted history when a supported agent continues the task.
+
+This is a design example, not a running database demonstration. A historical database view, a retained delivery receipt, and evidence that an agent applied a correction correctly are separate observations. The [technical example](https://lateralthinkingmachines.ai/overview/#technical-example) explains those boundaries with illustrative records and expected results.
+
+Teams can assemble these workflows with versioned storage, retrieval, messaging, and application logic. AtoposDB aims to maintain the connections among evidence versions, decisions, dependencies, and agent context within one coherent database and workspace. Comparative effort, cost, and outcome improvements still require measurement.
+
+## AI Memory research
+
+The [AI Memory research companion](https://lateralthinkingmachines.ai/research/ai-memory/) compares 31 selected graph and agent-memory offerings by supplied workflow and documented temporal representation and retrieval. It includes exact offering boundaries, primary sources, qualitative placement rationales, downloads, and a dated correction log.
+
+Published by Lateral Thinking Machines, the team building AtoposDB. AtoposDB is in development and is not assigned a competitive position. The research is documentation/source review, not an executed product benchmark.
+
+To challenge a placement, use the [AI Memory correction form](https://github.com/LateralThinkingMachine/atoposdb/issues/new?template=ai-memory-correction.yml). Include the evaluated offering and version, the exact interface, the disputed claim, and primary evidence or a reproducible example. Layout changes do not change research positions; substantiated evidence revisions can.
 
 ## What AtoposDB is for
 
-An agent's work produces context: facts it used, decisions it recorded, evidence it considered, corrections it received, and outcomes it observed. AtoposDB's development direction is to keep that knowledge connected to its history and available for later work.
+An agent workflow can record decisions, supplied evidence, accepted corrections, and observed outcomes. AtoposDB's development direction is to keep those records connected to their history and available for later permitted work. Recorded delivery does not establish the model's internal reliance or correct application.
 
 The database foundation is intended to support an independently usable engine, integrated components, and a complete collaborative workspace. These are development directions, not released offerings in this repository.
 
@@ -27,13 +45,13 @@ People and agents should be able to build knowledge and carry it across sessions
 
 ### Shared memory
 
-Give agents access to the project knowledge they need. Share context, decisions, and evidence while keeping individual and project memory distinct. Connect knowledge so collaborators can work from a common understanding.
+Give authorized agents access to a shared, versioned record of project evidence while keeping individual and project memory distinct. Shared access does not guarantee identical answers or correct application; supported integrations must expose their delivery and capture boundaries.
 
 [Explore shared memory](https://lateralthinkingmachines.ai/overview/#collaboration-title)
 
 ### Reconstruction
 
-Trace the recorded knowledge, decisions, and evidence behind earlier work. Reconstruct what was known at the time, then examine how later evidence changed the conclusions. Reconstruction is grounded in recorded information.
+Trace the recorded knowledge, decisions, and evidence behind earlier work. Reconstruct what the system had recorded at the time, then examine later corrections. Historical database state does not establish what a person or agent knew or received. Reconstruction depends on retained records, supported semantics, and current access rights.
 
 [Explore reconstruction](https://lateralthinkingmachines.ai/overview/#reconstruction-title)
 

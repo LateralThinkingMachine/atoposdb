@@ -1,0 +1,60 @@
+name: AI Memory research correction
+description: Challenge an offering boundary, evidence claim, or qualitative placement.
+title: "[AI Memory] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve the AI Memory research. Please identify a specific claim and its evidence. The map compares selected offerings, not overall product quality. AtoposDB is in development and is not plotted.
+        Research: https://lateralthinkingmachines.ai/research/ai-memory/
+  - type: input
+    id: offering
+    attributes:
+      label: Offering and evidence-record link
+      description: Name the exact product and link to its record in the companion.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Edition, version, deployment and configuration
+      description: Include a release or source pin where applicable.
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: Claim or placement to correct
+      description: State the current claim and the correction you propose.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Primary evidence or reproducible example
+      description: Link official documentation, source code, release notes or a reproducible test. State what the evidence establishes.
+    validations:
+      required: true
+  - type: dropdown
+    id: evidence_level
+    attributes:
+      label: Evidence level
+      options:
+        - Official documentation
+        - Inspected source at a stated pin
+        - Executed example with conditions and results
+        - Other or uncertain
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Interface, object scope and limits
+      description: For time-related claims, identify retained objects, selectors, corrections, retention, deletion and permissions. For workflow claims, identify supplied ingestion, recall, scoping and lifecycle operations.
+    validations:
+      required: true
+  - type: textarea
+    id: relationship
+    attributes:
+      label: Optional relationship to the offering
+      description: Maintainer, user, researcher, or other context that helps readers interpret the contribution.
